@@ -76,6 +76,7 @@ class WowneroRateTests(unittest.TestCase):
                 }
             ),
             response({"error": [], "result": {"XXMRZUSD": {"c": ["100"]}}}),
+            requests.ConnectionError("unified price API unavailable"),
         ]
 
         with self.assertRaisesRegex(RuntimeError, "rate providers unavailable"):
