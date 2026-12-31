@@ -141,7 +141,7 @@ export default function InvoicePaymentDetails({
           </span>
         </div>
       </summary>
-      <div className="mt-6 grid gap-6 lg:grid-cols-2">
+      <div className="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-2">
         <div className="rounded-2xl border border-stroke bg-white/60 p-5 shadow-soft">
           <div className="flex items-center justify-between gap-3">
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-ink-soft">
